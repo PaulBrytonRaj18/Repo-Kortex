@@ -1,0 +1,38 @@
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ── Environment & Secrets ────────────────────────────────────
+.env
+*.env.local
+*.env.production
+
+# ── IDEs ─────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# ── Node / Frontend ──────────────────────────────────────────
+node_modules/
+.next/
+frontend/.env.local
+
+# ── Logs ─────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Docker volumes (if mounted locally) ──────────────────────
+neo4j_data/
+qdrant_data/
